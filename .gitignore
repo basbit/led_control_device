@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Local/IDE (app has its own in LEDControlApp/)
+.vscode/settings.json.local
+*.local
