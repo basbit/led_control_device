@@ -22,3 +22,8 @@
 - В описании: что меняется и как протестировано.
 - Для UI: скриншоты/видео приветствуются.
 
+---
+
+## English
+
+Thanks for contributing. Keep changes in small, logical commits. Do not add secrets (keys, tokens, keystore, provisioning profiles). For BLE protocol changes, update firmware, app (separate repo: led_control_app), and docs. Code style: JS/TS — `yarn lint` in app repo; firmware — avoid `delay()` in hot paths, prefer `millis()`. In PRs describe what changed and how it was tested; screenshots/video welcome for UI.
